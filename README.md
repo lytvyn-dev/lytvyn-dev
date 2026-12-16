@@ -2,9 +2,9 @@ Hey, nice to see you,![Гіфка](https://user-images.githubusercontent.com/183
 
 ---------------------
 ### About me:
-As a Full-stack engineer, I combine creativity and technical skills to create impressive websites. I specialize in HTML, CSS, and JavaScript to design visually appealing and user-friendly interfaces. I enjoy pushing limits and achieving outstanding outcomes that make a lasting impression.
+As a Full-stack engineer, I combine creativity and technical skills to create impressive websites. I specialize in NestJs, Express, TS and React to design visually appealing and user-friendly interfaces and systems. I enjoy pushing limits and achieving outstanding outcomes that make a lasting impression.
 
-I am also developing in fullstack to be more flexible and bring more benefit to my future team.
+I am also developing in AI engineer to be more flexible and bring more benefit to my future team.
 
 ###
 **Info:** 
@@ -31,8 +31,7 @@ I am also developing in fullstack to be more flexible and bring more benefit to 
 * 🎣 hunting for predatory fish 
 * 🚴‍♀️ cycling 
 * 🌳 spend time in nature 
-* 📱 gadgets 
-* 💻 and of course coding
+* 📱 gadgets
                     
 ### Socials
                   
