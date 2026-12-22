@@ -5,9 +5,10 @@ Hey, nice to see you,![Гіфка](https://user-images.githubusercontent.com/183
 I'm a Full Stack Engineer with 4 years of commercial experience. I started in React and now work across the whole product, from database to interface.
 
 I work on products for a home-services company:
-• a multi-tenant B2B maintenance platform, co-built from the first commit (NestJS, PostgreSQL, React)
-• an autonomous coding agent that takes tasks from ticket to pull request, with 190+ changes merged
-• a step-by-step migration from a legacy system to an event-driven Node.js API
+
+- A multi-tenant B2B maintenance platform, co-built from the first commit (NestJS, PostgreSQL, React).
+- An autonomous coding agent that takes tasks from ticket to pull request, with 190+ changes merged.
+- A step-by-step migration from a legacy system to an event-driven Node.js API.
 
 I'm studying for a master's degree at the Department of Software Engineering and Artificial Intelligence, National University of Water and Environmental Engineering, and currently learning RAG and AI agent development.
 
