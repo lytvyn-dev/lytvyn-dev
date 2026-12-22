@@ -2,9 +2,14 @@ Hey, nice to see you,![Гіфка](https://user-images.githubusercontent.com/183
 
 ---------------------
 ### About me:
-As a Full-stack engineer, I combine creativity and technical skills to create impressive websites. I specialize in NestJs, Express, TS and React to design visually appealing and user-friendly interfaces and systems. I enjoy pushing limits and achieving outstanding outcomes that make a lasting impression.
+I'm a Full Stack Engineer with 4 years of commercial experience. I started in React and now work across the whole product, from database to interface.
 
-I am also developing in AI engineer to be more flexible and bring more benefit to my future team.
+I work on products for a home-services company:
+• a multi-tenant B2B maintenance platform, co-built from the first commit (NestJS, PostgreSQL, React)
+• an autonomous coding agent that takes tasks from ticket to pull request, with 190+ changes merged
+• a step-by-step migration from a legacy system to an event-driven Node.js API
+
+I'm studying for a master's degree at the Department of Software Engineering and Artificial Intelligence, National University of Water and Environmental Engineering, and currently learning RAG and AI agent development.
 
 ###
 **Info:** 
